@@ -178,4 +178,9 @@ If this repository is useful in your research, please cite the paper:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+The code, trained models and result tables are licensed under the [MIT License](LICENSE). The data tables keep the licenses of their sources:
+
+- 250 m grid tables and model datasets: [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.
+- Energy use of each building: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Data sources and licenses](Data/DATA_SOURCES.md) lists the source and license of each file.
