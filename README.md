@@ -1,12 +1,15 @@
 # Unlocking the potential of urban spatial structure to shape building energy demand at a large scale
 
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.scs.2026.107381-blue.svg)](https://doi.org/10.1016/j.scs.2026.107381)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
-[![EnergyPlus](https://img.shields.io/badge/EnergyPlus-24.1.0-green.svg)](https://energyplus.net/)
 [![Journal](https://img.shields.io/badge/Journal-Sustainable%20Cities%20and%20Society-2f855a.svg)](https://doi.org/10.1016/j.scs.2026.107381)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.scs.2026.107381-2b6cb0.svg)](https://doi.org/10.1016/j.scs.2026.107381)
+[![License](https://img.shields.io/badge/License-MIT-dd6b20.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-%3E%3D3.9-805ad5.svg)](https://www.python.org/)
 
 This repository accompanies the paper **"Unlocking the potential of urban spatial structure to shape building energy demand at a large scale"** (*Sustainable Cities and Society*, 2026). It contains the geospatial preprocessing, urban building energy modeling (UBEM), machine learning, explainability, and robustness-analysis workflows used for the city-scale case study in Xinwu District, Wuxi, China.
+
+## Publication
+
+H. Wang, Z. Wu, W. Gu, P. Liu, Q. Sun, and W. Wang, "Unlocking the potential of urban spatial structure to shape building energy demand at a large scale," *Sustainable Cities and Society*, vol. 143, Art. no. 107381, 2026. [https://doi.org/10.1016/j.scs.2026.107381](https://doi.org/10.1016/j.scs.2026.107381)
 
 ## Overview
 
@@ -20,7 +23,6 @@ The current archive includes:
 - reproducible workflows for **XGBoost**, **LightGBM**, **hold-out evaluation**, **OLS benchmarking**, **SHAP-based explainability**, and **denominator robustness checks**.
 
 The archived hold-out results indicate that the 20-feature XGBoost model achieves test `R²` values of **0.937** for cooling, **0.974** for heating, and **0.849** for other electricity demand on the released split.
-
 
 ## Repository Structure
 
@@ -56,6 +58,7 @@ The codebase is organized as follows:
 ├── Robust/                     # Denominator robustness experiments and outputs
 ├── UBEM8760/                   # Archived high-resolution simulation outputs and logs
 ├── figures/                    # Study-area, built-environment, and energy maps
+├── CITATION.cff               # Citation metadata
 ├── requirements.txt            # Python dependency list
 └── README.md                   # Project documentation
 ```
@@ -67,8 +70,8 @@ This project combines Python-based spatial analysis, EnergyPlus simulation, and 
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/haolinwang1313/Relationship-Between-Urban-Spatial-Structure-and-Urban-Energy-Demand.git
-cd Relationship-Between-Urban-Spatial-Structure-and-Urban-Energy-Demand
+git clone https://github.com/haolinwang1313/urban-structure-energy-demand.git
+cd urban-structure-energy-demand
 ```
 
 2. **Create a virtual environment and install Python dependencies**
@@ -158,18 +161,18 @@ python scripts/simulate_building_energy.py \
 
 ## Citation
 
-If this repository or workflow is useful in your research, please cite:
+If this repository is useful in your research, please cite the paper:
 
 ```bibtex
-@article{wang2026unlocking,
-  title={Unlocking the potential of urban spatial structure to shape building energy demand at a large scale},
-  author={Wang, Haolin and Wu, Zhi and Gu, Wei and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
-  journal={Sustainable Cities and Society},
-  year={2026},
-  pages={107381},
-  publisher={Elsevier},
-  doi={10.1016/j.scs.2026.107381},
-  url={https://doi.org/10.1016/j.scs.2026.107381}
+@article{wang2026structure,
+  title   = {Unlocking the potential of urban spatial structure to shape building energy demand at a large scale},
+  author  = {Wang, Haolin and Wu, Zhi and Gu, Wei and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
+  journal = {Sustainable Cities and Society},
+  volume  = {143},
+  pages   = {107381},
+  year    = {2026},
+  doi     = {10.1016/j.scs.2026.107381},
+  url     = {https://doi.org/10.1016/j.scs.2026.107381}
 }
 ```
 

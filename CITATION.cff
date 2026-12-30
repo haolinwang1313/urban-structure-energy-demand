@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Unlocking the potential of urban spatial structure to shape building energy demand at a large scale"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Haolin
+  - family-names: Wu
+    given-names: Zhi
+  - family-names: Gu
+    given-names: Wei
+  - family-names: Liu
+    given-names: Pengxiang
+  - family-names: Sun
+    given-names: Qirun
+  - family-names: Wang
+    given-names: Wei
+license: MIT
+repository-code: "https://github.com/haolinwang1313/urban-structure-energy-demand"
+preferred-citation:
+  type: article
+  title: "Unlocking the potential of urban spatial structure to shape building energy demand at a large scale"
+  authors:
+    - family-names: Wang
+      given-names: Haolin
+    - family-names: Wu
+      given-names: Zhi
+    - family-names: Gu
+      given-names: Wei
+    - family-names: Liu
+      given-names: Pengxiang
+    - family-names: Sun
+      given-names: Qirun
+    - family-names: Wang
+      given-names: Wei
+  journal: "Sustainable Cities and Society"
+  year: 2026
+  month: 6
+  volume: 143
+  pages: "107381"
+  doi: "10.1016/j.scs.2026.107381"
+  url: "https://doi.org/10.1016/j.scs.2026.107381"
